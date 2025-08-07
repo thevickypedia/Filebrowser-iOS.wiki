@@ -11,4 +11,4 @@
 11. Store server URLs in a drop down menu
 12. Saving settings shouldn’t drop out of settings menu
 13. Support markdown formatted view
-14. Font scroll down options for text files - within settings menu
+14. ~Font scroll down options for text files - within settings menu~
