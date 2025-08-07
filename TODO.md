@@ -1,6 +1,6 @@
 | #  | Task                                                                 | Status  | Results  |
 |----|----------------------------------------------------------------------|---------|----------|
-| 1  | Try opening a .exe file named as .log and see what happens           |   [x]   |          |
+| 1  | Try opening a .exe file named as .log and see what happens           |   :done:   |          |
 | 2  | Show time remaining for session in settings page                     |         |          |
 | 3  | Show server’s chunk size                                             |         |          |
 | 4  | Make text within info icon copy-able                                 |         |          |
