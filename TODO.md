@@ -13,4 +13,4 @@
 13. Support markdown formatted view
 14. ~Font scroll down options for text files - within settings menu~
 15. Disable logging with a void function
-16. Preparing to upload doesn't reset if operation is cancelled without adding files
+16. ~Preparing to upload doesn't reset if operation is cancelled without adding files~
