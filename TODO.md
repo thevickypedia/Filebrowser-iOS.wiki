@@ -1,6 +1,6 @@
 1. Try opening a .exe file named as .log and see what happens
 2. ~Show time remaining for session in settings page (possibly somewhere else)~
-3. Show server’s chunk size
+3. ~Show server’s chunk size~ - _`/api/settings` is only for admins, and not much useful_
 4. Make text within info icon copy-able
 5. Set memory and time limit for large preview files
 6. Address crashes during navigation
