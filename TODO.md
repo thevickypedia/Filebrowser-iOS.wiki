@@ -1,5 +1,5 @@
 1. Try opening a .exe file named as .log and see what happens
-~2. Show time remaining for session in settings page (possibly somewhere else)~
+2. ~Show time remaining for session in settings page (possibly somewhere else)~
 3. Show server’s chunk size
 4. Make text within info icon copy-able
 5. Set memory and time limit for large preview files
