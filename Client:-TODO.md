@@ -17,3 +17,4 @@
 17. ~Long file/folder names overflow is list view but not grid/module~
 18. Add modified date and size below each file/folder
 19. ~Selection mode is very weird in both `grid` and `module` views~
+20. While swiping images, folders get picked up and fails to load
