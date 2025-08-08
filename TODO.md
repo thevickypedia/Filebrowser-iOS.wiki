@@ -15,3 +15,4 @@
 15. ~Disable logging with a void function~ - _errors don't happen a lot, so not required during debug_
 16. ~Preparing to upload doesn't reset if operation is cancelled without adding files~
 17. Long file/folder names overflow is list view but not grid/module
+18. Add modified date and size below each file/folder
