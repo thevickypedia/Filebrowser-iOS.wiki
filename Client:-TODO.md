@@ -1,7 +1,7 @@
 ## In progress
 
 ## Not Started
-- Switch grid and module view to match WebUI
+- View option should be retained throughout the session
 - Set memory and time limit for large preview files  
 - Address crashes during navigation  
   - primarily home page  
@@ -29,6 +29,7 @@
 - ~While swiping images, folders get picked up and fails to load~  
 
 ## Won't Do
+- ~Switch grid and module view to match WebUI~ - _doesn't have to replicate WebUI_
 - ~Try opening a .exe file named as .log and see what happens~ - _not worth working on it, since user should have control over the server_  
 - ~Show server’s chunk size~ - `/api/settings` _is only for admins, and not much useful_  
 - ~Disable logging with a void function~ - _errors don't happen a lot, so not required during debug_  
