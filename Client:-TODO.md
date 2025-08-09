@@ -1,18 +1,20 @@
 ## In progress
 
 ## Not Started
+- Switch grid and module view to match WebUI
 - Set memory and time limit for large preview files  
 - Address crashes during navigation  
-      - primarily home page  
-      - sometimes only the navigationTitle updates while content changes  
-      - sometimes only the content updates while navigationTitle changes  
+  - primarily home page  
+  - sometimes only the navigationTitle updates while content changes  
+  - sometimes only the content updates while navigationTitle changes  
 - Search functionality  
 - Store server URLs in a drop down menu  
+  - Refer NextCloud like login
 - Support markdown formatted view  
 
 ## Completed
 - ~Images should be zoomable~
-- ~Implement Face ID~
+- ~Implement Face ID login~
 - ~Show time remaining for session in settings page (possibly somewhere else)~  
 - ~Make text within info icon copy-able~  
 - ~Make utf8 decodable files (textExtensions) copy-able~  
