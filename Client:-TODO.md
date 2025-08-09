@@ -1,7 +1,8 @@
 ## In progress
+- When a new server is added, `username`, `password` should reset
 
 ## Not Started
-- When a new server is added, `username`, `password` should reset
+- When `username` and `password` fields are visibly empty, there shouldn't be an API call to the server
 - Buttons look cluttered in FileListView (move them all under one or two buttons)
 - Cache should include serverURL so it's specific to the server
 - In grid view, all thumbnails get loaded instead of the ones currently in view
