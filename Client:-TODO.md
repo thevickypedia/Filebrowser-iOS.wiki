@@ -13,17 +13,19 @@
 ## Completed
 - ~Images should be zoomable~
 - ~Implement Face ID~
-- ~Try opening a .exe file named as .log and see what happens~ - _not worth working on it, since user should have control over the server_  
 - ~Show time remaining for session in settings page (possibly somewhere else)~  
-- ~Show server’s chunk size~ - `/api/settings` _is only for admins, and not much useful_  
 - ~Make text within info icon copy-able~  
 - ~Make utf8 decodable files (textExtensions) copy-able~  
 - ~Revisit thumbnail views~  
 - ~Saving settings shouldn’t drop out of settings menu~  
 - ~Font scroll down options for text files - within settings menu~  
-- ~Disable logging with a void function~ - _errors don't happen a lot, so not required during debug_  
 - ~Preparing to upload doesn't reset if operation is cancelled without adding files~  
 - ~Long file/folder names overflow is list view but not grid/module~  
 - ~Add modified date and size below each file/folder~  
 - ~Selection mode is very weird in both `grid` and `module` views~  
 - ~While swiping images, folders get picked up and fails to load~  
+
+## Won't Do
+- ~Try opening a .exe file named as .log and see what happens~ - _not worth working on it, since user should have control over the server_  
+- ~Show server’s chunk size~ - `/api/settings` _is only for admins, and not much useful_  
+- ~Disable logging with a void function~ - _errors don't happen a lot, so not required during debug_  
