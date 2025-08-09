@@ -1,6 +1,7 @@
 ## In progress
 
 ## Not Started
+- FaceID login broke session information in settings view
 - Switch grid and module view to match WebUI
 - Set memory and time limit for large preview files  
 - Address crashes during navigation  
