@@ -1,6 +1,8 @@
 ## In progress
+- FaceID being flaky
 
 ## Not Started
+- In grid view, all thumbnails get loaded instead of the ones currently in view
 - Set memory and time limit for large preview files  
 - Address crashes during navigation  
   - primarily home page  
