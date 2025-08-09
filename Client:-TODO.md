@@ -1,4 +1,4 @@
-1. Try opening a .exe file named as .log and see what happens
+1. ~Try opening a .exe file named as .log and see what happens~ - _not worth working on it, since user should have control over the server_
 2. ~Show time remaining for session in settings page (possibly somewhere else)~
 3. ~Show server’s chunk size~ - `/api/settings` _is only for admins, and not much useful_
 4. ~Make text within info icon copy-able~
