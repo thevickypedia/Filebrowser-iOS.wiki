@@ -1,5 +1,4 @@
 ## In progress
-- FaceID being flaky
 
 ## Not Started
 - In grid view, all thumbnails get loaded instead of the ones currently in view
@@ -14,6 +13,7 @@
 - Support markdown formatted view  
 
 ## Completed
+- ~Clearing known servers should also delete the current state~
 - ~View option should be retained throughout the session~
 - ~FaceID login broke session information in settings view~
 - ~Images should be zoomable~
