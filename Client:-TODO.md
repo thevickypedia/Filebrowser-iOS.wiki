@@ -1,6 +1,7 @@
 ## In progress
 
 ## Not Started
+- Buttons look cluttered in FileListView (move them all under one or two buttons)
 - Cache should include serverURL so it's specific to the server
 - In grid view, all thumbnails get loaded instead of the ones currently in view
 - Set memory and time limit for large preview files  
