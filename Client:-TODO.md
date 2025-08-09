@@ -1,7 +1,6 @@
 ## In progress
 
 ## Not Started
-- View option should be retained throughout the session
 - Set memory and time limit for large preview files  
 - Address crashes during navigation  
   - primarily home page  
@@ -13,6 +12,7 @@
 - Support markdown formatted view  
 
 ## Completed
+- ~View option should be retained throughout the session~
 - ~FaceID login broke session information in settings view~
 - ~Images should be zoomable~
 - ~Implement Face ID login~
