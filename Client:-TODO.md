@@ -4,6 +4,9 @@
 4. ~Make text within info icon copy-able~
 5. Set memory and time limit for large preview files
 6. Address crashes during navigation
+      - primarily home page
+      - sometimes only the navigationTitle updates while content changes
+      - sometimes only the content updates while navigationTitle changes
 7. Search functionality
 8. ~Make utf8 decodable files (textExtensions) copy-able~
 9. Images should be zoomable
