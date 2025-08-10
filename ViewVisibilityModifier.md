@@ -1412,7 +1412,7 @@ The [threshold](https://github.com/thevickypedia/Filebrowser-iOS/blob/03fef43/Fi
 </details>
 
 <details>
-<summary><strong>Grid view (new)</strong></summary>
+<summary><strong>Grid view</strong></summary>
 
 > :notebook: Loaded 26 items
 
