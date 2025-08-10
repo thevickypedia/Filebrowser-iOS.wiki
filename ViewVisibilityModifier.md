@@ -3,6 +3,8 @@
 <details>
 <summary><strong>List View</strong></summary>
 
+> :notebook: Loaded 31 items
+
 ```
 ℹ️ INFO [10:47:44.117] Loaded 593 items at path: /Pictures/iPhone
 🐛 DEBUG [10:47:44.666] Cache stored: file:///var/mobile/Containers/Data/Application/1D13EF4B-C6BC-496E-89F1-20EDDF1A00F1/Library/Caches/filecache/cache-http_10_1_9_10_8080-Pictures_iPhone_FullSizeRender_71_jpg-thumb-2016-08-28T09-15-06-05-00
@@ -73,6 +75,8 @@
 
 <details>
 <summary><strong>Grid view (old)</strong></summary>
+
+> :notebook: Loaded 1170 items
 
 ```
 ℹ️ INFO [10:51:20.026] Loaded 593 items at path: /Pictures/iPhone
@@ -1251,6 +1255,8 @@
 
 <details>
 <summary><strong>Grid view (new)</strong></summary>
+
+> :notebook: Loaded 26 items
 
 ```
 ℹ️ INFO [10:45:58.705] Loaded 593 items at path: /Pictures/iPhone
