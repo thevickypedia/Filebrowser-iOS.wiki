@@ -2,6 +2,7 @@
 
 <details>
 <summary><strong>List View</strong></summary>
+
 ```
 ℹ️ INFO [10:47:44.117] Loaded 593 items at path: /Pictures/iPhone
 🐛 DEBUG [10:47:44.666] Cache stored: file:///var/mobile/Containers/Data/Application/1D13EF4B-C6BC-496E-89F1-20EDDF1A00F1/Library/Caches/filecache/cache-http_10_1_9_10_8080-Pictures_iPhone_FullSizeRender_71_jpg-thumb-2016-08-28T09-15-06-05-00
@@ -72,6 +73,7 @@
 
 <details>
 <summary><strong>Grid view (old)</strong></summary>
+
 ```
 ℹ️ INFO [10:51:20.026] Loaded 593 items at path: /Pictures/iPhone
 🐛 DEBUG [10:51:20.027] Cache stored: file:///var/mobile/Containers/Data/Application/45132A78-C2D3-431A-A707-A63AD76DF416/Library/Caches/filecache/cache-http_10_1_9_10_8080-Pictures_iPhone_IMG_0557_JPG-thumb-2016-01-13T19-12-06-06-00
@@ -1249,6 +1251,7 @@
 
 <details>
 <summary><strong>Grid view (new)</strong></summary>
+
 ```
 ℹ️ INFO [10:45:58.705] Loaded 593 items at path: /Pictures/iPhone
 🐛 DEBUG [10:46:00.345] Cache stored: file:///var/mobile/Containers/Data/Application/1D13EF4B-C6BC-496E-89F1-20EDDF1A00F1/Library/Caches/filecache/cache-http_10_1_9_10_8080-Pictures_iPhone_FullSizeRender_4_jpg-thumb-2016-08-11T23-16-41-05-00
