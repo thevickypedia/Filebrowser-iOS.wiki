@@ -2,7 +2,6 @@
 
 ## Not Started
 - Allow deleting stored server URLs individually
-- When `username` and `password` fields are visibly empty, there shouldn't be an API call to the server
 - Buttons look cluttered in FileListView (move them all under one or two buttons)
 - Cache should include serverURL so it's specific to the server
 - In grid view, all thumbnails get loaded instead of the ones currently in view
@@ -14,6 +13,7 @@
 - Support markdown formatted view  
 
 ## Completed
+- ~When `username` and `password` fields are visibly empty, there shouldn't be an API call to the server~
 - ~When a new server is added, `username`, `password` should reset~
 - ~Clearing known servers should also delete the current state~
 - ~View option should be retained throughout the session~
