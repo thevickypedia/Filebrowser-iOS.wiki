@@ -7,10 +7,7 @@
 - Cache should include serverURL so it's specific to the server
 - In grid view, all thumbnails get loaded instead of the ones currently in view
 - Set memory and time limit for large preview files  
-- Address crashes during navigation  
-  - primarily home page  
-  - sometimes only the navigationTitle updates while content changes  
-  - sometimes only the content updates while navigationTitle changes  
+- Some functions are 
 - Search functionality  
 - Store server URLs in a drop down menu  
   - Refer NextCloud like login
@@ -20,6 +17,10 @@
 - ~When a new server is added, `username`, `password` should reset~
 - ~Clearing known servers should also delete the current state~
 - ~View option should be retained throughout the session~
+- ~Address crashes during navigation~
+  - ~primarily home page~
+  - ~sometimes only the navigationTitle updates while content changes~
+  - ~sometimes only the content updates while navigationTitle changes~
 - ~FaceID login broke session information in settings view~
 - ~Images should be zoomable~
 - ~Implement Face ID login~
