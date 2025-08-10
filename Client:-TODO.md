@@ -2,7 +2,6 @@
 
 ## Not Started
 - Allow deleting stored server URLs individually
-- Buttons look cluttered in FileListView (move them all under one or two buttons)
 - In grid view, all thumbnails get loaded instead of the ones currently in view
 - Set memory and time limit for large preview files  
 - Some functions are 
@@ -12,6 +11,7 @@
 - Support markdown formatted view  
 
 ## Completed
+- ~Buttons look cluttered in FileListView (move them all under one or two buttons)~
 - ~When `username` and `password` fields are visibly empty, there shouldn't be an API call to the server~
 - ~When a new server is added, `username`, `password` should reset~
 - ~Cache should include serverURL so it's specific to the server~
