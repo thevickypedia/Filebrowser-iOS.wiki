@@ -1,7 +1,6 @@
 ## In progress
 
 ## Not Started
-- Clearing cache doesn’t always work
 - Only the current server’s cache should be cleared
 - In grid view, all thumbnails get loaded instead of the ones currently in view
 - Set memory and time limit for large preview files  
@@ -39,6 +38,7 @@
 - ~While swiping images, folders get picked up and fails to load~  
 
 ## Won't Do
+- ~Clearing cache doesn’t always work~ - _it works, just faster when immediately reopened because the server also caches_
 - ~All login error messages should auto disappear after 5s - reuse existing if possible~ - _made them click-able alerts_
 - ~Switch grid and module view to match WebUI~ - _doesn't have to replicate WebUI_
 - ~Try opening a .exe file named as .log and see what happens~ - _not worth working on it, since user should have control over the server_  
