@@ -2,7 +2,6 @@
 
 ## Not Started
 - In grid view, all thumbnails get loaded instead of the ones currently in view
-- Set memory and time limit for large preview files  
 - Some functions are passed state variables
 - Search functionality
 - Support markdown formatted view  
@@ -36,6 +35,9 @@
 - ~Add modified date and size below each file/folder~  
 - ~Selection mode is very weird in both `grid` and `module` views~  
 - ~While swiping images, folders get picked up and fails to load~  
+
+## May be
+- Set memory and time limit for large preview files
 
 ## Won't Do
 - ~Clearing cache doesn’t always work~ - _it works, just faster when immediately reopened because the server also caches_
