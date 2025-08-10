@@ -47,7 +47,7 @@ The [threshold](https://github.com/thevickypedia/Filebrowser-iOS/blob/03fef43/Fi
 </details>
 
 <details>
-<summary><strong>List view (old)</strong></summary>
+<summary><strong>List view (new)</strong></summary>
 
 > :notebook: Loaded 31 items
 
