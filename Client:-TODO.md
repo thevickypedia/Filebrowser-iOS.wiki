@@ -1,5 +1,4 @@
 ## In progress
-- When a new server is added, `username`, `password` should reset
 
 ## Not Started
 - Allow deleting stored server URLs individually
@@ -18,6 +17,7 @@
 - Support markdown formatted view  
 
 ## Completed
+- ~When a new server is added, `username`, `password` should reset~
 - ~Clearing known servers should also delete the current state~
 - ~View option should be retained throughout the session~
 - ~FaceID login broke session information in settings view~
