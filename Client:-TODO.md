@@ -1,12 +1,12 @@
 ## In progress
 
 ## Not Started
-- In grid view, all thumbnails get loaded instead of the ones currently in view
 - Some functions are passed state variables
 - Search functionality
 - Support markdown formatted view  
 
 ## Completed
+- ~In grid view, all thumbnails get loaded instead of the ones currently in view~ - full write up [here](https://github.com/thevickypedia/Filebrowser-iOS/wiki/ViewVisibilityModifier)
 - ~Only the current server’s cache should be cleared~
 - ~Allow deleting stored server URLs individually~
 - ~Buttons look cluttered in FileListView (move them all under one or two buttons)~
