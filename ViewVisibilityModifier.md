@@ -1319,3 +1319,5 @@ The [threshold](https://github.com/thevickypedia/Filebrowser-iOS/blob/03fef43/Fi
 🐛 DEBUG [10:46:00.451] Cache retrieved: file:///var/mobile/Containers/Data/Application/1D13EF4B-C6BC-496E-89F1-20EDDF1A00F1/Library/Caches/filecache/cache-http_10_1_9_10_8080-Pictures_iPhone_FullSizeRender_13_jpg-thumb-2016-08-28T09-15-07-05-00
 ```
 </details>
+
+Next iteration: It could be worth fine-tuning the threshold or adding conditions to filter out items that have already started loading.
