@@ -1,7 +1,6 @@
 ## In progress
 
 ## Not Started
-- Only the current server’s cache should be cleared
 - In grid view, all thumbnails get loaded instead of the ones currently in view
 - Set memory and time limit for large preview files  
 - Some functions are passed state variables
@@ -9,6 +8,7 @@
 - Support markdown formatted view  
 
 ## Completed
+- ~Only the current server’s cache should be cleared~
 - ~Allow deleting stored server URLs individually~
 - ~Buttons look cluttered in FileListView (move them all under one or two buttons)~
 - ~When `username` and `password` fields are visibly empty, there shouldn't be an API call to the server~
