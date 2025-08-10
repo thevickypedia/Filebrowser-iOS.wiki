@@ -3,7 +3,6 @@
 
 ## Not Started
 - Allow deleting stored server URLs individually
-- All login error messages should auto disappear after 5s - reuse existing if possible
 - When `username` and `password` fields are visibly empty, there shouldn't be an API call to the server
 - Buttons look cluttered in FileListView (move them all under one or two buttons)
 - Cache should include serverURL so it's specific to the server
@@ -37,6 +36,7 @@
 - ~While swiping images, folders get picked up and fails to load~  
 
 ## Won't Do
+- ~All login error messages should auto disappear after 5s - reuse existing if possible~ - _made them click-able alerts_
 - ~Switch grid and module view to match WebUI~ - _doesn't have to replicate WebUI_
 - ~Try opening a .exe file named as .log and see what happens~ - _not worth working on it, since user should have control over the server_  
 - ~Show server’s chunk size~ - `/api/settings` _is only for admins, and not much useful_  
