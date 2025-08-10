@@ -1,7 +1,7 @@
 ## In progress
+- Allow deleting stored server URLs individually
 
 ## Not Started
-- Allow deleting stored server URLs individually
 - Clearing cache doesn’t always work
 - Only the current server’s cache should be cleared
 - In grid view, all thumbnails get loaded instead of the ones currently in view
