@@ -1,9 +1,9 @@
 ## In progress
+- Search functionality
 
 ## Not Started
 - Some functions are passed state variables
-- Search functionality
-- Support markdown formatted view  
+
 
 ## Completed
 - ~In grid view, all thumbnails get loaded instead of the ones currently in view~ - full write up [here](https://github.com/thevickypedia/Filebrowser-iOS/wiki/ViewVisibilityModifier)
@@ -40,6 +40,7 @@
 - Set memory and time limit for large preview files
 
 ## Won't Do
+- Support markdown formatted view - _nah_
 - ~Clearing cache doesn’t always work~ - _it works, just faster when immediately reopened because the server also caches_
 - ~All login error messages should auto disappear after 5s - reuse existing if possible~ - _made them click-able alerts_
 - ~Switch grid and module view to match WebUI~ - _doesn't have to replicate WebUI_
