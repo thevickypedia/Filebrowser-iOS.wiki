@@ -1362,8 +1362,9 @@ The [threshold](https://github.com/thevickypedia/Filebrowser-iOS/blob/03fef43/Fi
 🐛 DEBUG [10:46:00.451] Cache retrieved: file:///var/mobile/Containers/Data/Application/1D13EF4B-C6BC-496E-89F1-20EDDF1A00F1/Library/Caches/filecache/cache-http_10_1_9_10_8080-Pictures_iPhone_FullSizeRender_13_jpg-thumb-2016-08-28T09-15-07-05-00
 ```
 </details>
+</details>
 
------
+-------
 
 <details>
 <summary>e5018df</summary>
@@ -1444,4 +1445,5 @@ The [threshold](https://github.com/thevickypedia/Filebrowser-iOS/blob/03fef43/Fi
 🐛 DEBUG [12:13:59.970] Cache stored: file:///var/mobile/Containers/Data/Application/E1E581BD-47D8-4CA4-B851-271E0D13B5E2/Library/Caches/filecache/cache-http_10_1_9_10_8080-Pictures_iPhone_FullSizeRender_5_jpg-thumb-2016-08-11T23-15-15-05-00
 🐛 DEBUG [12:13:59.970] Cache stored: file:///var/mobile/Containers/Data/Application/E1E581BD-47D8-4CA4-B851-271E0D13B5E2/Library/Caches/filecache/cache-http_10_1_9_10_8080-Pictures_iPhone_FullSizeRender_3_jpg-thumb-2016-08-11T23-15-40-05-00
 ```
+</details>
 </details>
