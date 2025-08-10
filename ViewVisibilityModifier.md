@@ -1,5 +1,9 @@
 [03fef43](https://github.com/thevickypedia/Filebrowser-iOS/commit/03fef43f6e8e58bfdc4358679699bbbacaee08b8)
 
+The [threshold](https://github.com/thevickypedia/Filebrowser-iOS/blob/03fef43/FileBrowserClient/FileBrowserClient/RemoteThumbnail.swift#L43) controls when the thumbnail load is triggered. Setting it to 0 means thumbnails start loading when they’re exactly at the edge of the viewport, but not before. If it's set to a higher value (like 100px), it loads thumbnails just before they come into view.
+
+> The ViewVisibilityModifier may be firing for items within the threshold range, even if they’re not fully visible yet.
+
 <details>
 <summary><strong>List View</strong></summary>
 
