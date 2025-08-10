@@ -1,5 +1,4 @@
 ## In progress
-- Allow deleting stored server URLs individually
 
 ## Not Started
 - Clearing cache doesn’t always work
@@ -11,6 +10,7 @@
 - Support markdown formatted view  
 
 ## Completed
+- ~Allow deleting stored server URLs individually~
 - ~Buttons look cluttered in FileListView (move them all under one or two buttons)~
 - ~When `username` and `password` fields are visibly empty, there shouldn't be an API call to the server~
 - ~When a new server is added, `username`, `password` should reset~
