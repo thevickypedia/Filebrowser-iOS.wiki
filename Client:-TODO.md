@@ -1,12 +1,14 @@
 ## In progress
-- Search functionality
+- Make navigation title copy-able
 
 ## Not Started
+- Search functionality in existing directory
 - ℹ️ button within `FileDetailView` becomes weird when filename is long
 - Filename in `FileDetailView` should copy-able (no select)
 - Some functions are passed state variables
 
 ## Completed
+- Search functionality
 - ~In grid view, all thumbnails get loaded instead of the ones currently in view~ - full write up [here](https://github.com/thevickypedia/Filebrowser-iOS/wiki/ViewVisibilityModifier)
 - ~Only the current server’s cache should be cleared~
 - ~Allow deleting stored server URLs individually~
