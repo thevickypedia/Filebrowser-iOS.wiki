@@ -3,7 +3,6 @@
 ## Not Started
 - Allow deleting stored server URLs individually
 - Buttons look cluttered in FileListView (move them all under one or two buttons)
-- Cache should include serverURL so it's specific to the server
 - In grid view, all thumbnails get loaded instead of the ones currently in view
 - Set memory and time limit for large preview files  
 - Some functions are 
@@ -15,6 +14,7 @@
 ## Completed
 - ~When `username` and `password` fields are visibly empty, there shouldn't be an API call to the server~
 - ~When a new server is added, `username`, `password` should reset~
+- ~Cache should include serverURL so it's specific to the server~
 - ~Clearing known servers should also delete the current state~
 - ~View option should be retained throughout the session~
 - ~Address crashes during navigation~
