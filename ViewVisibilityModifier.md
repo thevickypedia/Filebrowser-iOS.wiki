@@ -5,7 +5,49 @@ The [threshold](https://github.com/thevickypedia/Filebrowser-iOS/blob/03fef43/Fi
 > The ViewVisibilityModifier may be firing for items within the threshold range, even if they’re not fully visible yet.
 
 <details>
-<summary><strong>List View</strong></summary>
+<summary><strong>List view (old)</strong></summary>
+
+> :notebook: Loaded 31 items
+
+```
+ℹ️ INFO [11:58:15.428] Loaded 593 items at path: /Pictures/iPhone
+🐛 DEBUG [11:58:15.702] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_71_jpg-thumb-2016-08-28T09-15-06-05-00
+🐛 DEBUG [11:58:15.702] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_66_jpg-thumb-2016-08-28T08-51-06-05-00
+🐛 DEBUG [11:58:15.702] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_57_jpg-thumb-2016-08-28T09-14-24-05-00
+🐛 DEBUG [11:58:15.702] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_60_jpg-thumb-2016-08-28T09-14-43-05-00
+🐛 DEBUG [11:58:15.702] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_50_jpg-thumb-2016-08-28T08-48-17-05-00
+🐛 DEBUG [11:58:15.703] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_54_jpg-thumb-2016-08-28T08-48-42-05-00
+🐛 DEBUG [11:58:15.703] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_70_jpg-thumb-2016-08-28T09-14-29-05-00
+🐛 DEBUG [11:58:15.703] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_40_jpg-thumb-2016-08-28T08-49-48-05-00
+🐛 DEBUG [11:58:15.703] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_34_jpg-thumb-2016-08-28T08-51-05-05-00
+🐛 DEBUG [11:58:15.704] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_70_jpg-thumb-2016-08-28T09-14-29-05-00
+🐛 DEBUG [11:58:15.703] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_16_jpg-thumb-2016-08-28T08-50-58-05-00
+🐛 DEBUG [11:58:15.704] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_13_jpg-thumb-2016-08-28T09-15-07-05-00
+🐛 DEBUG [11:58:15.704] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_66_jpg-thumb-2016-08-28T08-51-06-05-00
+🐛 DEBUG [11:58:15.704] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_5_jpg-thumb-2016-08-11T23-15-15-05-00
+🐛 DEBUG [11:58:15.704] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_3_jpg-thumb-2016-08-11T23-15-40-05-00
+🐛 DEBUG [11:58:15.704] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_71_jpg-thumb-2016-08-28T09-15-06-05-00
+🐛 DEBUG [11:58:15.704] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_4_jpg-thumb-2016-08-11T23-16-41-05-00
+🐛 DEBUG [11:58:15.704] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_2_jpg-thumb-2016-08-11T23-18-22-05-00
+🐛 DEBUG [11:58:15.724] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_7643FAED_0A13_404C_927C_FD277F8072EC_jpg-thumb-2016-12-29T19-22-51-06-00
+🐛 DEBUG [11:58:15.725] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_60_jpg-thumb-2016-08-28T09-14-43-05-00
+🐛 DEBUG [11:58:15.728] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_54_jpg-thumb-2016-08-28T08-48-42-05-00
+🐛 DEBUG [11:58:15.729] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_57_jpg-thumb-2016-08-28T09-14-24-05-00
+🐛 DEBUG [11:58:15.733] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_40_jpg-thumb-2016-08-28T08-49-48-05-00
+🐛 DEBUG [11:58:15.736] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_50_jpg-thumb-2016-08-28T08-48-17-05-00
+🐛 DEBUG [11:58:15.783] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_5_jpg-thumb-2016-08-11T23-15-15-05-00
+🐛 DEBUG [11:58:15.797] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_34_jpg-thumb-2016-08-28T08-51-05-05-00
+🐛 DEBUG [11:58:15.803] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_16_jpg-thumb-2016-08-28T08-50-58-05-00
+🐛 DEBUG [11:58:15.805] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_13_jpg-thumb-2016-08-28T09-15-07-05-00
+🐛 DEBUG [11:58:15.819] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_3_jpg-thumb-2016-08-11T23-15-40-05-00
+🐛 DEBUG [11:58:15.829] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_4_jpg-thumb-2016-08-11T23-16-41-05-00
+🐛 DEBUG [11:58:15.832] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_FullSizeRender_2_jpg-thumb-2016-08-11T23-18-22-05-00
+🐛 DEBUG [11:58:15.909] Cache stored: file:///var/mobile/Containers/Data/Application/C6C24A8D-A48B-4C3D-B334-FB6B481EBD55/Library/Caches/filecache/cache-http_192_168_1_100_4434-Pictures_iPhone_7643FAED_0A13_404C_927C_FD277F8072EC_jpg-thumb-2016-12-29T19-22-51-06-00
+```
+</details>
+
+<details>
+<summary><strong>List view (old)</strong></summary>
 
 > :notebook: Loaded 31 items
 
