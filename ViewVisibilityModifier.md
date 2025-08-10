@@ -1320,4 +1320,4 @@ The [threshold](https://github.com/thevickypedia/Filebrowser-iOS/blob/03fef43/Fi
 ```
 </details>
 
-Next iteration: It could be worth fine-tuning the threshold or adding conditions to filter out items that have already started loading.
+**Next iteration:** It could be worth fine-tuning the threshold or adding conditions to filter out items that have already started loading.
