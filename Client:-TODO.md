@@ -3,6 +3,7 @@
 ## Not Started
 - Display network errors before login (not in home page)
 - Thumbnails for videos as well
+- Change all `url.relativePath` to log `path` and `query` (new util func)
 - Some functions are passed as state variables
 - Reduce code redundancy and cleanup
 - Restructure code overall with groups (xcode)
