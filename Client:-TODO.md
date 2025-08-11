@@ -1,6 +1,8 @@
 ## In progress
 
 ## Not Started
+- Cancel search
+- Display network errors before login (not in home page)
 - Some functions are passed as state variables
 - Reduce code redundancy and cleanup
 - Restructure code overall with groups (xcode)
