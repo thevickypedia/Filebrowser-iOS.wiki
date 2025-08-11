@@ -1,10 +1,11 @@
 ## In progress
-- Search functionality for types
 
 ## Not Started
 - Some functions are passed state variables
 
 ## Completed
+- Search functionality for types
+- Search functionality for dedicated directory
 - ℹ️ button within `FileDetailView` becomes weird when filename is long
 - Search functionality
 - ~In grid view, all thumbnails get loaded instead of the ones currently in view~ - full write up [here](https://github.com/thevickypedia/Filebrowser-iOS/wiki/ViewVisibilityModifier)
