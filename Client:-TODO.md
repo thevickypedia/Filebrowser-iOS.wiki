@@ -1,7 +1,9 @@
 ## In progress
 
 ## Not Started
-- Some functions are passed state variables
+- Some functions are passed as state variables
+- Reduce code redundancy and cleanup
+- Restructure code overall with groups (xcode)
 
 ## Completed
 - Search functionality for types
