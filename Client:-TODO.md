@@ -1,13 +1,13 @@
 ## In progress
 
 ## Not Started
-- Cancel search
 - Display network errors before login (not in home page)
 - Some functions are passed as state variables
 - Reduce code redundancy and cleanup
 - Restructure code overall with groups (xcode)
 
 ## Completed
+- Cancel search
 - Search functionality for types
 - Search functionality for dedicated directory
 - ℹ️ button within `FileDetailView` becomes weird when filename is long
