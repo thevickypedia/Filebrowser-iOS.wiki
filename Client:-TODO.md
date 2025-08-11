@@ -2,6 +2,7 @@
 
 ## Not Started
 - Display network errors before login (not in home page)
+- Thumbnails for videos as well
 - Some functions are passed as state variables
 - Reduce code redundancy and cleanup
 - Restructure code overall with groups (xcode)
