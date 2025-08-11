@@ -1,5 +1,4 @@
 ## In progress
-- Make navigation title copy-able
 
 ## Not Started
 - Search functionality in existing directory
@@ -43,6 +42,7 @@
 - Set memory and time limit for large preview files
 
 ## Won't Do
+- Make navigation title copy-able - _no easy way_
 - Support markdown formatted view - _nah_
 - ~Clearing cache doesn’t always work~ - _it works, just faster when immediately reopened because the server also caches_
 - ~All login error messages should auto disappear after 5s - reuse existing if possible~ - _made them click-able alerts_
