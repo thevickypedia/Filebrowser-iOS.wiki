@@ -1,7 +1,6 @@
 ## In progress
 
 ## Not Started
-- Display network errors before login (not in home page)
 - Thumbnails for videos as well
 - Change all `url.relativePath` to log `path` and `query` (new util func)
 - Some functions are passed as state variables
@@ -9,6 +8,7 @@
 - Restructure code overall with groups (xcode)
 
 ## Completed
+- Display network errors before login (not in home page)
 - Cancel search
 - Search functionality for types
 - Search functionality for dedicated directory
