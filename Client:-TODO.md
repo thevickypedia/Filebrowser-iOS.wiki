@@ -1,6 +1,7 @@
 ## In progress
 
 ## Not Started
+- Each `func` in `FileListView` checks for `serverURL` and `token` individually
 - Keep `self.` usage consistent
 - Thumbnails for videos as well
 - Change all `url.relativePath` to log `path` and `query` (new util func)
