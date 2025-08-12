@@ -1,6 +1,7 @@
 ## In progress
 
 ## Not Started
+- Keep `self.` usage consistent
 - Thumbnails for videos as well
 - Change all `url.relativePath` to log `path` and `query` (new util func)
 - Some functions are passed as state variables
