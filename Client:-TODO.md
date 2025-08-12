@@ -1,13 +1,14 @@
 ## In progress
 
 ## Not Started
-- Each `func` in `FileListView` checks for `serverURL` and `token` individually
-- Keep `self.` usage consistent
 - Thumbnails for videos as well
-- Change all `url.relativePath` to log `path` and `query` (new util func)
-- Some functions are passed as state variables
 - Reduce code redundancy and cleanup
-- Restructure code overall with groups (xcode)
+  - `removePrefix` is a boiler plate overhead - use `url.appendPathComponent` instead
+  - Each `func` in `FileListView` checks for `serverURL` and `token` individually
+  - Keep `self.` usage consistent
+  - Change all `url.relativePath` to log `path` and `query` (new util func)
+  - Some functions are passed as state variables
+  - Restructure code overall with groups (xcode)
 
 ## Completed
 - Display network errors before login (not in home page)
