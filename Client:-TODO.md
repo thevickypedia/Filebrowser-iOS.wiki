@@ -5,12 +5,12 @@
 - Issue at home page (sometimes during nav, but mostly immediately after login but always home)
   - `Update NavigationRequestObserver tried to update multiple times per frame.`
 - Reduce code redundancy and cleanup
-  - Each `func` in `FileListView` checks for `serverURL` and `token` individually
   - Keep `self.` usage consistent
   - Some functions are passed as state variables
   - Restructure code overall with groups (xcode)
 
 ## Completed
+- Each `func` in `FileListView` checks for `serverURL` and `token` individually
 - Change all `url.relativePath` to log `path` and `query` (new util func)
 - `removePrefix` is a boiler plate overhead - use `url.appendPathComponent` instead
 - Display network errors before login (not in home page)
