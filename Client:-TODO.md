@@ -1,16 +1,18 @@
 ## In progress
 
 ## Not Started
-- Thumbnails for videos as well
+- Thumbnails for videos
+- Issue at home page (sometimes during nav, but mostly immediately after login but always home)
+  - `Update NavigationRequestObserver tried to update multiple times per frame.`
 - Reduce code redundancy and cleanup
-  - `removePrefix` is a boiler plate overhead - use `url.appendPathComponent` instead
   - Each `func` in `FileListView` checks for `serverURL` and `token` individually
   - Keep `self.` usage consistent
-  - Change all `url.relativePath` to log `path` and `query` (new util func)
   - Some functions are passed as state variables
   - Restructure code overall with groups (xcode)
 
 ## Completed
+- Change all `url.relativePath` to log `path` and `query` (new util func)
+- `removePrefix` is a boiler plate overhead - use `url.appendPathComponent` instead
 - Display network errors before login (not in home page)
 - Cancel search
 - Search functionality for types
