@@ -1,4 +1,5 @@
 ## In progress
+- Thumbnails get stored and retrieved twice
 
 ## Not Started
 - Issue at home page (sometimes during nav, but mostly immediately after login but always home)
