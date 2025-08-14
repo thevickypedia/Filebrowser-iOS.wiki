@@ -1,7 +1,6 @@
 ## In progress
 
 ## Not Started
-- Thumbnails for videos
 - Issue at home page (sometimes during nav, but mostly immediately after login but always home)
   - `Update NavigationRequestObserver tried to update multiple times per frame.`
 - Reduce code redundancy and cleanup
@@ -10,6 +9,7 @@
   - Restructure code overall with groups (xcode)
 
 ## Completed
+- Thumbnails for videos
 - Each `func` in `FileListView` checks for `serverURL` and `token` individually
 - Change all `url.relativePath` to log `path` and `query` (new util func)
 - `removePrefix` is a boiler plate overhead - use `url.appendPathComponent` instead
