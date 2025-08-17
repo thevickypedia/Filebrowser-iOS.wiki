@@ -1,5 +1,4 @@
 ## In progress
-- Thumbnails get stored and retrieved twice
 
 ## Not Started
 - Issue at home page (sometimes during nav, but mostly immediately after login but always home)
@@ -10,6 +9,8 @@
   - Restructure code overall with groups (xcode)
 
 ## Completed
+- Non admins break most action items
+- Thumbnails get stored and retrieved twice
 - Thumbnails for videos
 - Each `func` in `FileListView` checks for `serverURL` and `token` individually
 - Change all `url.relativePath` to log `path` and `query` (new util func)
