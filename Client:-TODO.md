@@ -1,14 +1,14 @@
 ## In progress
 
 ## Not Started
-- Issue at home page (sometimes during nav, but mostly immediately after login but always home)
-  - `Update NavigationRequestObserver tried to update multiple times per frame.`
 - Reduce code redundancy and cleanup
   - Keep `self.` usage consistent
   - Some functions are passed as state variables
   - Restructure code overall with groups (xcode)
 
 ## Completed
+- Issue at home page (sometimes during nav, but mostly immediately after login but always home)
+  - `Update NavigationRequestObserver tried to update multiple times per frame.`
 - Non admins break most action items
 - Thumbnails get stored and retrieved twice
 - Thumbnails for videos
