@@ -1,7 +1,6 @@
 ## In progress
 
 ## Not Started
-- ⁠Navigating back to FileListView from FileDetailView goes to top of page instead of where we left off
 - ⁠Implement full screen view on images
 - ⁠Full screen toggle button on videos should disappear along with other controls
 - Reduce code redundancy and cleanup
@@ -60,6 +59,7 @@
 - Set memory and time limit for large preview files
 
 ## Won't Do
+- ⁠Navigating back to FileListView from FileDetailView goes to top of page instead of where we left off - _no easy way_
 - Make navigation title copy-able - _no easy way_
 - Support markdown formatted view - _nah_
 - ~Clearing cache doesn’t always work~ - _it works, just faster when immediately reopened because the server also caches_
