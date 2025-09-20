@@ -1,14 +1,14 @@
 ## In progress
 
 ## Not Started
+
+## Completed
 - ⁠Implement full screen view on images
 - ⁠Full screen toggle button on videos should disappear along with other controls
 - Reduce code redundancy and cleanup
   - Keep `self.` usage consistent
   - Some functions are passed as state variables
   - Restructure code overall with groups (xcode)
-
-## Completed
 - ⁠Double tap to zoom focuses center of the image instead of where touched
 - Swiping in zoomed in view navigates to next/previous image
 - Issue at home page (sometimes during nav, but mostly immediately after login but always home)
