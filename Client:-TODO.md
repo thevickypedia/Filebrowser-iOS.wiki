@@ -1,10 +1,9 @@
 ## In progress
+- When files are removed do the same for cache?
 
 ## Not Started
 - PDF show number of pages
 - Automatic upload/download restarts when server connection resets
-- When files are moved/copied - do the same for cache?
-- When files are removed - do the same for cache?
 - Logout should erase token or disable at server side
 
 ## Completed
@@ -65,6 +64,7 @@
 - Set memory and time limit for large preview files
 
 ## Won't Do
+- When files are moved/copied do the same for cache? - _uses file modification stamp_
 - ⁠Navigating back to FileListView from FileDetailView goes to top of page instead of where we left off - _no easy way_
 - Make navigation title copy-able - _no easy way_
 - Support markdown formatted view - _nah_
