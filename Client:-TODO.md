@@ -1,4 +1,6 @@
 ## In progress
+- Log to a file to be accessed from the iPhone
+- Resume playback doesn't honor videos that were rewinded
 
 ## Not Started
 - PDF show number of pages
