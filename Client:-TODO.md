@@ -1,8 +1,14 @@
 ## In progress
 
 ## Not Started
+- PDF show number of pages
+- Automatic upload/download restarts when server connection resets
+- When files are moved/copied - do the same for cache?
+- When files are removed - do the same for cache?
+- Logout should erase token or disable at server side
 
 ## Completed
+- Unify download between FileListView and FileDetailView
 - ⁠Implement full screen view on images
 - ⁠Full screen toggle button on videos should disappear along with other controls
 - Reduce code redundancy and cleanup
