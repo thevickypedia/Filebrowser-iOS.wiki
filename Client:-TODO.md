@@ -1,5 +1,4 @@
 ## In progress
-- When files are removed do the same for cache?
 
 ## Not Started
 - PDF show number of pages
@@ -65,6 +64,7 @@
 
 ## Won't Do
 - When files are moved/copied do the same for cache? - _uses file modification stamp_
+- When files are removed do the same for cache? - _only applies for files and not really worth while cache can be cleared with one touch_
 - ⁠Navigating back to FileListView from FileDetailView goes to top of page instead of where we left off - _no easy way_
 - Make navigation title copy-able - _no easy way_
 - Support markdown formatted view - _nah_
