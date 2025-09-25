@@ -1,6 +1,7 @@
 ## In progress
 
 ## Not Started
+- Download option should always show save to files/photos
 - SaveToFiles doesn't actually store to files instead does it to sandbox `FileManager`
 - Add toggle button to filter log files (show all by default)
   - Possibly export files from there to `Files` app
