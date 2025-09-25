@@ -1,13 +1,13 @@
 ## In progress
-- Log to a file to be accessed from the iPhone
 - Resume playback doesn't honor videos that were rewinded
 
 ## Not Started
-- PDF show number of pages
 - Automatic upload/download restarts when server connection resets
 - Logout should erase token or disable at server side
 
 ## Completed
+- PDF show number of pages
+- Log to a file to be accessed from the iPhone
 - Unify download between FileListView and FileDetailView
 - ⁠Implement full screen view on images
 - ⁠Full screen toggle button on videos should disappear along with other controls
