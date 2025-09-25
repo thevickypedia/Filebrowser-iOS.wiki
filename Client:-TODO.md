@@ -6,6 +6,7 @@
 - Logout should erase token or disable at server side
 
 ## Completed
+- Pause/Resume upload and download
 - PDF show number of pages
 - Log to a file to be accessed from the iPhone
 - Unify download between FileListView and FileDetailView
