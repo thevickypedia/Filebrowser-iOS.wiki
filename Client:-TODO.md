@@ -2,6 +2,8 @@
 
 ## Not Started
 - SaveToFiles doesn't actually store to files instead does it to sandbox `FileManager`
+- Add toggle button to filter log files (show all by default)
+  - Possibly export files from there to `Files` app
 - Search should include hidden files/folders only when hide dot files option is disabled (server side)
 - Automatic upload/download restarts when server connection resets
 - Logout should erase/disable token at server side (server side)
