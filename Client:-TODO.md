@@ -1,12 +1,13 @@
 ## In progress
 
 ## Not Started
-- Resume playback doesn't honor videos that were rewinded
+- SaveToFiles doesn't actually store to files instead does it to sandbox `FileManager`
 - Search should include hidden files/folders only when hide dot files option is disabled (server side)
 - Automatic upload/download restarts when server connection resets
 - Logout should erase/disable token at server side (server side)
 
 ## Completed
+- Resume playback doesn't honor videos that were rewinded
 - Pause/Resume upload and download
 - PDF show number of pages
 - Log to a file to be accessed from the iPhone
