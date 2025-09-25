@@ -1,9 +1,10 @@
 ## In progress
-- Resume playback doesn't honor videos that were rewinded
 
 ## Not Started
+- Resume playback doesn't honor videos that were rewinded
+- Search should include hidden files/folders only when hide dot files option is disabled (server side)
 - Automatic upload/download restarts when server connection resets
-- Logout should erase token or disable at server side
+- Logout should erase/disable token at server side (server side)
 
 ## Completed
 - Pause/Resume upload and download
