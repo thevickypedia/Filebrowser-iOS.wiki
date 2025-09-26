@@ -1,7 +1,6 @@
 ## In progress
 
 ## Not Started
-- Create an option to drag and multi-select
 - Auto-detect number of log lines and create new files
 - Rename or create folder name doesn’t reset
 - Download option should always show save to files/photos
@@ -76,6 +75,7 @@
 - Set memory and time limit for large preview files
 
 ## Won't Do
+- Create an option to drag and multi-select - _very flaky and memory intensive_
 - When files are moved/copied do the same for cache? - _uses file modification stamp_
 - When files are removed do the same for cache? - _only applies for files and not really worth while cache can be cleared with one touch_
 - ⁠Navigating back to FileListView from FileDetailView goes to top of page instead of where we left off - _no easy way_
