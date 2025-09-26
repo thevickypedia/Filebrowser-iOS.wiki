@@ -1,8 +1,6 @@
 ## In progress
 
 ## Not Started
-- Preparing files never shown in upload stack
-  - Differentiate upload queue vs pending queue in upload stack
 - Create an option to drag and multi-select
 - Auto-detect number of log lines and create new files
 - Rename or create folder name doesn’t reset
@@ -13,6 +11,8 @@
 - Logout should erase/disable token at server side (server side)
 
 ## Completed
+- Preparing files never shown in upload stack
+  - Differentiate upload queue vs pending queue in upload stack
 - Add toggle button to filter log files (show all by default)
   - Possibly export files from there to `Files` app
 - Resume playback doesn't honor videos that were rewinded
