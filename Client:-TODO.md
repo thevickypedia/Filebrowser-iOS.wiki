@@ -1,6 +1,11 @@
 ## In progress
 
 ## Not Started
+- Preparing files never shown in upload stack
+  - Differentiate upload queue vs pending queue in upload stack
+- Create an option to drag and multi-select
+- Auto-detect number of log lines and create new files
+- Rename or create folder name doesn’t reset
 - Download option should always show save to files/photos
 - SaveToFiles doesn't actually store to files instead does it to sandbox `FileManager`
 - Search should include hidden files/folders only when hide dot files option is disabled (server side)
