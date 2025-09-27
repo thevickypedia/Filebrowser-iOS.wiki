@@ -3,13 +3,13 @@
 ## Not Started
 - Auto-detect number of log lines and create new files
 - Rename or create folder name doesn’t reset
-- Download option should always show save to files/photos
-- SaveToFiles doesn't actually store to files instead does it to sandbox `FileManager`
 - Search should include hidden files/folders only when hide dot files option is disabled (server side)
 - Automatic upload/download restarts when server connection resets
 - Logout should erase/disable token at server side (server side)
 
 ## Completed
+- SaveToFiles doesn't actually store to files instead does it to sandbox `FileManager`
+- Download option should always show save to files/photos
 - Preparing files never shown in upload stack
   - Differentiate upload queue vs pending queue in upload stack
 - Add toggle button to filter log files (show all by default)
