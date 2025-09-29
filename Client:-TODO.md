@@ -6,7 +6,7 @@
 - Logout should erase/disable token at server side (server side)
 
 ## Completed
-- Auto-detect number of log lines and create new files - ~_too expensive to introduced generic file size check instead_~
+- Auto-detect number of log lines and create new files - ~_too expensive, so introduced generic file size check instead_~
 - Rename or create folder name doesn’t reset
 - SaveToFiles doesn't actually store to files instead does it to sandbox `FileManager`
 - Download option should always show save to files/photos
