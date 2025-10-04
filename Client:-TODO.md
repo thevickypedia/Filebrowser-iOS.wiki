@@ -1,8 +1,12 @@
 ## In progress
 
 ## Not Started
+- bug: Auth refreshed in the background but UI shows 401
+- bug: Switch user without faceID is still enabling faceID when logged out
+- perf: Set upper bound for temp location during uploads
+- feat: Automatic upload/download restarts when server connection resets
+###### Server
 - Search should include hidden files/folders only when hide dot files option is disabled (server side)
-- Automatic upload/download restarts when server connection resets
 - Logout should erase/disable token at server side (server side)
 
 ## Completed
