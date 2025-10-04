@@ -2,7 +2,6 @@
 
 ## Not Started
 - bug: Auth refreshed in the background but UI shows 401
-- bug: Switch user without faceID is still enabling faceID when logged out
 - perf: Set upper bound for temp location during uploads
 - feat: Automatic upload/download restarts when server connection resets
 ###### Server
@@ -10,6 +9,7 @@
 - Logout should erase/disable token at server side (server side)
 
 ## Completed
+- Switch user without faceID is still enabling faceID when logged out
 - Auto-detect number of log lines and create new files - ~_too expensive, so introduced generic file size check instead_~
 - Rename or create folder name doesn’t reset
 - SaveToFiles doesn't actually store to files instead does it to sandbox `FileManager`
