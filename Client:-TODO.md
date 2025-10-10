@@ -5,10 +5,10 @@
 - perf: Set upper bound for temp location during uploads
 - feat: Automatic upload/download restarts when server connection resets
 ###### Server
-- Search should include hidden files/folders only when hide dot files option is disabled (server side)
 - Logout should erase/disable token at server side (server side)
 
 ## Completed
+- Search should include hidden files/folders only when hide dot files option is disabled (server side) - _client side implementation [a094acd](https://github.com/thevickypedia/Filebrowser-iOS/commit/a094acd3fb4baf87259dc5956a7039f3081baabd)_
 - Switch user without faceID is still enabling faceID when logged out
 - Auto-detect number of log lines and create new files - ~_too expensive, so introduced generic file size check instead_~
 - Rename or create folder name doesn’t reset
